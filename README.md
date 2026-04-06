@@ -14,6 +14,14 @@ This project analyzes how social media usage impacts productivity, mood, and wel
 
 ---
 
+## 📁 Project Structure
+
+- Social-Media-Usage-Analysis.ipynb → Main analysis notebook  
+- CIE -2 Dva.csv → Dataset  
+- README.md → Project documentation
+
+---
+
 ## 📈 Key Insights
 
 * Increased social media usage is associated with lower productivity
